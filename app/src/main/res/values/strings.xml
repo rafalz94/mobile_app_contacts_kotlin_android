@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Moja Aplikacja</string>
+    <string name="main_activity_title">Witaj w mojej aplikacji</string>
+    <string name="main_activity_author">Autor: Rafał Zieliński</string>
+    <string name="main_activity_button_click">Kliknij</string>
+    <string name="main_activity_button_count">Zacznij liczyć</string>
+    <string name="main_activity_button_list">Moja pierwsza lista</string>
+    <string name="second_activity_hint">Wpisz numer</string>
+    <string name="second_activity_button">Pokaż numer</string>
+</resources>

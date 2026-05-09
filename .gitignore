@@ -1,0 +1,41 @@
+# Android / Gradle
+*.iml
+.gradle
+/local.properties
+local.properties
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Android Studio / IntelliJ IDEA
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+/.idea/studiobot.xml
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Kotlin
+*.class
+*.kotlin_module
+
+# APK / Bundle
+*.apk
+*.aab
+*.ap_
+
+# Proguard
+*.pro.bak
+
+# Notatki prywatne (nie commitować)
+INSTRUKCJE.md
+projekt_notatki.md
