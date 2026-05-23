@@ -10,15 +10,7 @@ local.properties
 .cxx
 
 # Android Studio / IntelliJ IDEA
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-/.idea/deploymentTargetSelector.xml
-/.idea/deviceManager.xml
-/.idea/studiobot.xml
+/.idea/
 
 # macOS
 .DS_Store

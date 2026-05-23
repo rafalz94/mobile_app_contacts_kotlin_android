@@ -86,19 +86,10 @@ fun ContactsScreen(
     recentContacts: List<ContactData> = sampleRecentContacts,
     contacts: List<ContactData> = sampleContactList,
     onProfileClick: () -> Unit = {},
-    onAddClick: () -> Unit = {}
+    onAddClick: () -> Unit = {},
+    onContactClick: (Int) -> Unit = {}
 ) {
     var searchQuery by remember { mutableStateOf("") }
-    var selectedContact by remember { mutableStateOf<ContactData?>(null) }
-
-    // Jeśli kontakt wybrany — pokaż ekran szczegółów
-    selectedContact?.let { contact ->
-        ContactDetailsScreen(
-            contact = contact,
-            onBackClick = { selectedContact = null }
-        )
-        return
-    }
 
     val filteredContacts = remember(searchQuery, contacts) {
         if (searchQuery.isBlank()) contacts
@@ -158,7 +149,7 @@ fun ContactsScreen(
             items(filteredContacts) { contact ->
                 ContactItem(
                     data = contact,
-                    onClick = { selectedContact = contact }
+                    onClick = { onContactClick(contacts.indexOf(contact)) }
                 )
                 HorizontalDivider(
                     modifier = Modifier.padding(horizontal = 16.dp),

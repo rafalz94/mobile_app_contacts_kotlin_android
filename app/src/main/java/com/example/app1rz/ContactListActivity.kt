@@ -14,7 +14,7 @@ class ContactListActivity : ComponentActivity() {
         setContent {
             MaterialTheme {
                 Surface(modifier = Modifier.fillMaxSize()) {
-                    ContactsScreen()
+                    AppNavHost()
                 }
             }
         }
